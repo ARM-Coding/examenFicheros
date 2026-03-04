@@ -1,0 +1,8 @@
+..........
+Venta número: 1
+Euros: 300 euros
+Instante de compra: 4-3-2026 11:44:10
+..........
+Venta número: 2
+Euros: 400 euros
+Instante de compra: 4-3-2026 11:44:25
